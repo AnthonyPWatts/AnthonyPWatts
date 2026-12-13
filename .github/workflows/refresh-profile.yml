@@ -1,0 +1,29 @@
+name: Refresh profile technologies
+
+on:
+  schedule:
+    - cron: '23 6 * * 1' # Mondays at 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Read published packages and public project files
+        shell: pwsh
+        run: ./scripts/Update-Profile.ps1
+      - name: Commit changed fields
+        run: |
+          git diff --check
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refreshed published targets and project versions" -- README.md
+          git push origin HEAD:main
