@@ -39,7 +39,7 @@ Choose the sports and shows you’re catching up on. DeSpoilerize [checks pages 
 | :---: | :---: | :---: |
 | [![Chrome Web Store version][store]](https://chromewebstore.google.com/detail/despoilerize/ekckhdeeoilbnocmcpnhbcocbapjpmof) | [![GitHub release version][release]](https://github.com/AnthonyPWatts/Despoilerize/releases/latest) | [![Source package version][source]](https://github.com/AnthonyPWatts/Despoilerize/blob/main/package.json) |
 
-[![Manifest version on main][manifest]](https://github.com/AnthonyPWatts/Despoilerize/blob/main/manifest.json) · [Built with TypeScript <!-- typescript -->5.9.3<!-- /typescript --> and Vite <!-- vite -->8.0.16<!-- /vite -->](https://github.com/AnthonyPWatts/Despoilerize/blob/main/package-lock.json)
+[![Manifest version on main][manifest]](https://github.com/AnthonyPWatts/Despoilerize/blob/main/manifest.json) · [Built with TypeScript <!-- typescript -->5.9.3<!-- /typescript --> and Vite <!-- vite -->8.4.2<!-- /vite -->](https://github.com/AnthonyPWatts/Despoilerize/blob/main/package-lock.json)
 
 [See it in action](https://github.com/AnthonyPWatts/Despoilerize#see-it-in-use) · [How spoiler detection works](https://anthonypwatts.co.uk/projects/despoilerize/#detection)
 
